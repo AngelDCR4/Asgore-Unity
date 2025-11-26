@@ -148,7 +148,7 @@ Se cuenta con un video demostrativo del proyecto:
 
 > **Asgore Video Demostrativo – Hecho con Clipchamp**
 
-*(Agregar aquí el enlace al video cuando esté disponible, por ejemplo YouTube o Drive.)*
+https://drive.google.com/file/d/1glRPimiUAwa9fFpnblopCdcovDpzZ7NB/view?usp=sharing
 
 ---
 
